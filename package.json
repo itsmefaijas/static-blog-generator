@@ -1,0 +1,1 @@
+{ "name": "static-blog-generator", "version": "1.0.0", "private": true, "description": "Zero-dependency Node.js Markdown blog generator with tags, RSS and sitemap", "bin": { "static-blog": "build.js" }, "scripts": { "build": "node build.js", "test": "node --test" }, "author": "Faijas Thacharakkal", "license": "MIT", "engines": { "node": ">=18" } }

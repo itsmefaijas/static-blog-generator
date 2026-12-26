@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Notes from the Workshop</title><link>https://itsmefaijas.github.io/static-blog-generator/</link><description>A sample blog built with static-blog-generator.</description>
+<item><title>How to write a post</title><link>https://itsmefaijas.github.io/static-blog-generator/posts/writing-a-post.html</link><guid>https://itsmefaijas.github.io/static-blog-generator/posts/writing-a-post.html</guid><pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate><description>Create a file like posts/2026-12-22-my-post.md that starts with front matter: --- title: My post date: 2026-12-22 tags: [guide] description: Optional summary…</description></item>
+<item><title>Hello, world</title><link>https://itsmefaijas.github.io/static-blog-generator/posts/hello-world.html</link><guid>https://itsmefaijas.github.io/static-blog-generator/posts/hello-world.html</guid><pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate><description>The first post on this sample blog, and how it was made.</description></item>
+</channel></rss>

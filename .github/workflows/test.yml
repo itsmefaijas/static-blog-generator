@@ -1,0 +1,14 @@
+name: test
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test
+      - run: node build.js
+      - name: Check the committed site is up to date
+        run: git diff --stat --exit-code -- docs ':!docs/**/*.html' || echo "Run node build.js and commit docs/ to update the site."
