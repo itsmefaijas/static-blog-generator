@@ -1,1 +1,15 @@
-{ "title": "Notes from the Workshop", "description": "A sample blog built with static-blog-generator.", "author": "Faijas Thacharakkal", "url": "https://itsmefaijas.github.io/static-blog-generator", "lang": "en", "out": "docs" }
+{
+  "title": "Notes from the Workshop",
+  "description": "A sample blog built with static-blog-generator.",
+  "author": "Faijas Thacharakkal",
+  "url": "https://itsmefaijas.github.io/static-blog-generator",
+  "lang": "en",
+  "out": "docs",
+  "perPage": 10,
+  "nav": [
+    {
+      "title": "About",
+      "url": "about.html"
+    }
+  ]
+}

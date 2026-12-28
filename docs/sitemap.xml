@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://itsmefaijas.github.io/static-blog-generator/</loc></url>
+<url><loc>https://itsmefaijas.github.io/static-blog-generator/posts/whats-new.html</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://itsmefaijas.github.io/static-blog-generator/posts/writing-a-post.html</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://itsmefaijas.github.io/static-blog-generator/posts/hello-world.html</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://itsmefaijas.github.io/static-blog-generator/tags/guide.html</loc></url>
+<url><loc>https://itsmefaijas.github.io/static-blog-generator/tags/features.html</loc></url>
+<url><loc>https://itsmefaijas.github.io/static-blog-generator/tags/markdown.html</loc></url>
+<url><loc>https://itsmefaijas.github.io/static-blog-generator/tags/meta.html</loc></url>
+<url><loc>https://itsmefaijas.github.io/static-blog-generator/about.html</loc></url>
+<url><loc>https://itsmefaijas.github.io/static-blog-generator/archive.html</loc></url>
+<url><loc>https://itsmefaijas.github.io/static-blog-generator/tags/index.html</loc></url>
 </urlset>

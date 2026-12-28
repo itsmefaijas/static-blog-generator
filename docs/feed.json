@@ -1,0 +1,53 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Notes from the Workshop",
+  "home_page_url": "https://itsmefaijas.github.io/static-blog-generator/",
+  "feed_url": "https://itsmefaijas.github.io/static-blog-generator/feed.json",
+  "description": "A sample blog built with static-blog-generator.",
+  "language": "en",
+  "authors": [
+    {
+      "name": "Faijas Thacharakkal"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://itsmefaijas.github.io/static-blog-generator/posts/whats-new.html",
+      "url": "https://itsmefaijas.github.io/static-blog-generator/posts/whats-new.html",
+      "title": "A tour of the blog features",
+      "summary": "Search, an archive, a table of contents, related posts, pinned posts, a JSON Feed and a local preview server.",
+      "content_html": "<p>This post shows what the generator can do. It has three sections, so it gets a table of contents on its own.</p>\n<h2 id=\"finding-posts\">Finding posts <a class=\"anchor\" href=\"#finding-posts\" aria-label=\"Link to this section\">#</a></h2>\n<p>Every blog gets a <strong>search page</strong> that works without a server, an <strong>archive</strong> grouped by year and a page for each tag. The home page splits into pages of <code>perPage</code> posts (10 if you don't set it).</p>\n<h2 id=\"writing-posts\">Writing posts <a class=\"anchor\" href=\"#writing-posts\" aria-label=\"Link to this section\">#</a></h2>\n<p>Start a post with one command:</p>\n<pre><code>node build.js --new &quot;My next post&quot; --tags guide,notes</code></pre>\n<p>It creates a draft in <code>posts/</code>. Front matter you can use:</p>\n<table><thead><tr><th>Field</th><th>What it does</th></tr></thead><tbody><tr><td><code>pinned: true</code></td><td>Keeps the post at the top of the home page</td></tr><tr><td><code>updated: 2026-12-30</code></td><td>Shows an updated date and tells search engines</td></tr><tr><td><code>image: static/cover.png</code></td><td>Cover picture and share image</td></tr><tr><td><code>toc: true</code> or <code>false</code></td><td>Turns the table of contents on or off</td></tr><tr><td><code>lang: ar</code></td><td>Writes the post right to left</td></tr><tr><td><code>draft: true</code></td><td>Hidden until you build with <code>--drafts</code></td></tr></tbody></table>\n<p>Posts with a date in the future wait until that day.</p>\n<h2 id=\"sharing-and-feeds\">Sharing and feeds <a class=\"anchor\" href=\"#sharing-and-feeds\" aria-label=\"Link to this section\">#</a></h2>\n<p>Each post has share links, related posts and share tags for social media and search engines. Readers can follow by RSS (<code>feed.xml</code>) or JSON Feed (<code>feed.json</code>).</p>\n<h3 id=\"preview-on-your-computer\">Preview on your computer <a class=\"anchor\" href=\"#preview-on-your-computer\" aria-label=\"Link to this section\">#</a></h3>\n<p>Run <code>node build.js --serve</code> and open <code>http://localhost:8080</code>. The site rebuilds when you save a file.</p>",
+      "date_published": "2026-12-26T00:00:00Z",
+      "date_modified": "2026-12-26T00:00:00Z",
+      "tags": [
+        "guide",
+        "features"
+      ]
+    },
+    {
+      "id": "https://itsmefaijas.github.io/static-blog-generator/posts/writing-a-post.html",
+      "url": "https://itsmefaijas.github.io/static-blog-generator/posts/writing-a-post.html",
+      "title": "How to write a post",
+      "summary": "Create a file like posts/2026-12-22-my-post.md that starts with front matter: --- title: My post date: 2026-12-22 tags: [guide] description: Optional summary…",
+      "content_html": "<p>Create a file like <code>posts/2026-12-22-my-post.md</code> that starts with front matter:</p>\n<pre><code>---\ntitle: My post\ndate: 2026-12-22\ntags: [guide]\ndescription: Optional summary for the home page and RSS.\n---</code></pre>\n<p>Then write in Markdown: <strong>bold</strong>, <em>italic</em>, lists, quotes, <code>code</code>, tables and <a href=\"https://github.com/itsmefaijas\" target=\"_blank\" rel=\"noopener noreferrer\">links</a>.</p>\n<blockquote><p>Run <code>node build.js</code> and open <code>docs/index.html</code>.</p></blockquote>",
+      "date_published": "2026-12-22T00:00:00Z",
+      "date_modified": "2026-12-22T00:00:00Z",
+      "tags": [
+        "guide",
+        "markdown"
+      ]
+    },
+    {
+      "id": "https://itsmefaijas.github.io/static-blog-generator/posts/hello-world.html",
+      "url": "https://itsmefaijas.github.io/static-blog-generator/posts/hello-world.html",
+      "title": "Hello, world",
+      "summary": "The first post on this sample blog, and how it was made.",
+      "content_html": "<p>This blog is built by a <strong>tiny Node.js script with no dependencies</strong>. Each post is a Markdown file in the <code>posts/</code> folder.</p>\n<h2 id=\"why-static\">Why static? <a class=\"anchor\" href=\"#why-static\" aria-label=\"Link to this section\">#</a></h2>\n<ul><li>It is fast and free to host on GitHub Pages</li><li>There is nothing to hack and nothing to update</li><li>Your posts are plain text files you own</li></ul>",
+      "date_published": "2026-12-20T00:00:00Z",
+      "date_modified": "2026-12-20T00:00:00Z",
+      "tags": [
+        "meta"
+      ]
+    }
+  ]
+}
