@@ -63,4 +63,4 @@ The date prefix in the file name is dropped from the address (`posts/my-post.htm
 
 ## License
 
-MIT © Faijas Thacharakkal
+MIT © Faijas · AutoTechServe
